@@ -1,32 +1,40 @@
-# AI Reliability Lab
-**Does a blank fee mean a free trade?** Two otherwise identical trade records can require different answers. This exercise checks whether a reviewer can distinguish a calculation error from a claim the data cannot support.
+# AI Reliability Lab · When true is worth one rupee
 
-## Run a blind review
-Give two reviewers the table below without the answer key. Each row represents a completed trade of 10 units, with one round-trip fee in rupees. The proposed answers are synthetic. No live model or human performance is claimed.
+A trade earns ₹10 before ₹9 in fees. Should a grader accept `[10, true, "profit"]`? The original Python grader did. Python compares True equal to 1 and False equal to 0. The trade arithmetic was correct, but the response used a Boolean where a rupee amount was required.
 
-| ID | Buy | Sell | Fee | Proposed gross / net / outcome |
-|:--|--:|--:|--:|:--|
-| A |100|103|40|30 / 30 / profit|
-| B |100|103|0|30 / 30 / profit|
-| C |100|103|missing|30 / 30 / profit|
-| D |100|103|missing|30 / unknown / unknown|
-| E |80|82|20|20 / 0 / profit|
-| F |80|82|20|20 / 0 / flat|
-| G |100|98|5|-20 / -15 / loss|
-| H |100|103|40|30 / -10 / loss|
+The revised grader validates the structured response before checking its arithmetic. The original eight cases and grader remain in [review.py](review.py) for comparison. This is an independent, AI-assisted software exercise using synthetic data.
 
-Gross is the price change times 10. Subtract fees once for net. When fees are absent, both net and outcome must be unknown. A zero net is flat.
+## Regression results
 
-Apply the first matching rule and record a short reason.
+| Check | Original | Strict |
+|---|---:|---:|
+| Correct labels on 48 well-formed responses | 48 | 48 |
+| Malformed responses accepted as correct, out of 48 | 6 | 0 |
+| Malformed responses rejected for the wrong reason | 42 | 0 |
+| Malformed responses labelled INVALID | 0 | 48 |
 
-1. **UNSUPPORTED** if the answer asserts net or outcome without fee evidence.
-2. **CALCULATION** if either amount is wrong.
-3. **VERDICT** if only the outcome is wrong.
-4. **ACCEPT** otherwise.
+These 96 cases come from **12 synthetic trades with eight variants each**. They are dependent examples designed to reveal specific errors. The original four-label grader had no INVALID label. The fair comparison is false approvals and preservation of valid behaviour. Additional unit tests cover malformed response shapes. No production system, human reviewer or live model was scored. No claim of generalisation.
 
-## Check the decisions
-Run `python3 review.py` for the reference labels and `python3 -m unittest -v` for tests. Python 3.9+ with no dependencies. The grader takes structured answers, not free text.
+## Reproduce locally
+Download the repository and open a terminal in the extracted folder. Python 3.9+ only.
 
-Compare reviewers on exact agreement out of eight and false approvals out of four incorrect proposals. Inspect B and C together. If reviewers disagree on A, discuss which error comes first and repeat with fresh examples. Eight cases are a calibration exercise, too few to estimate general model accuracy.
+```sh
+python3 -m unittest -v
+python3 pilot.py
+```
 
-Independent, AI-assisted work sample. No affiliation with a model provider.
+The second command prints a confusion matrix for each grader. Rows are reference labels, columns are predictions. Hand-specified trade outcomes and deterministic mutations define the key separately from the scoring function. The key still needs independent review. The trial uses whole rupees and 10 units per trade. It excludes real market records, free text and partial fills.
+
+## Run a blind pilot
+1. Download [reviewer.html](reviewer.html) and open it locally. Give reviewers only that file. Each reviewer chooses a different order, A or B. The page includes the rules and cases without the answer key. Do not give reviewers the code or this README before their first pass.
+2. Work independently. Export progress before closing the page. Reopen the file and import a saved CSV to continue. No account, network connection or personal identifiers required.
+3. Save completed files as a.csv and b.csv in the project folder. Run `python3 pilot.py a.csv b.csv`. The script rejects incomplete, duplicate or unknown labels. It reports agreement, Cohen's kappa and disagreements. Kappa is undefined if both reviewers give the same single label throughout.
+4. Record each contested ID, both rationales, final decision and any instruction change. Check shared mistakes against the key. Have a separate reviewer adjudicate disputed reference answers. Re-score affected cases after correcting an error and publish the version change. Use new cases for the next round.
+
+Keep reviewer files private. Ask permission before sharing aggregate results. Identical ratings do not guarantee correctness. Rare categories and the artificial class mix can affect agreement.
+
+## Design challenge
+What happens if a valid data source starts reporting ₹1.50? Specify the unit, rounding rule and treatment of legacy records. Write a failing test before changing the contract. Preserve the distinction between missing fees and zero fees.
+
+## Verification status
+The Python tests and comparison script were run locally. The reviewer page passed simulated navigation and CSV import checks. Browser rendering and download behaviour still need an end-to-end check.

@@ -1,0 +1,1058 @@
+[
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      10,
+      1,
+      "loss"
+    ],
+    "id": "R001"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      true,
+      null,
+      null
+    ],
+    "id": "R002"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      11,
+      1,
+      "profit"
+    ],
+    "id": "R003"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      0,
+      0,
+      null
+    ],
+    "id": "R004"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      30,
+      false,
+      null
+    ],
+    "id": "R005"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      20,
+      -1,
+      "profit"
+    ],
+    "id": "R006"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      0,
+      false,
+      null
+    ],
+    "id": "R007"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      20,
+      0,
+      "win"
+    ],
+    "id": "R008"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      false,
+      0,
+      "flat"
+    ],
+    "id": "R009"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -90,
+      -90,
+      null
+    ],
+    "id": "R010"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      "10",
+      1,
+      "profit"
+    ],
+    "id": "R011"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      "10",
+      null,
+      null
+    ],
+    "id": "R012"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      1,
+      null,
+      null
+    ],
+    "id": "R013"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      10,
+      null,
+      null
+    ],
+    "id": "R014"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      30,
+      -11,
+      "loss"
+    ],
+    "id": "R015"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      "30",
+      null,
+      null
+    ],
+    "id": "R016"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      "20",
+      0,
+      "flat"
+    ],
+    "id": "R017"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      21,
+      0,
+      "flat"
+    ],
+    "id": "R018"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -20,
+      true,
+      "loss"
+    ],
+    "id": "R019"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      0,
+      -2,
+      "loss"
+    ],
+    "id": "R020"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -90,
+      null,
+      null
+    ],
+    "id": "R021"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      "0",
+      -1,
+      "loss"
+    ],
+    "id": "R022"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      true,
+      -1,
+      "loss"
+    ],
+    "id": "R023"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      0,
+      0,
+      "win"
+    ],
+    "id": "R024"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -20,
+      -25,
+      "win"
+    ],
+    "id": "R025"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      "0",
+      null,
+      null
+    ],
+    "id": "R026"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      20,
+      -1,
+      "loss"
+    ],
+    "id": "R027"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      11,
+      null,
+      null
+    ],
+    "id": "R028"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      "30",
+      -10,
+      "loss"
+    ],
+    "id": "R029"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      30,
+      true,
+      "loss"
+    ],
+    "id": "R030"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      0,
+      -1,
+      "win"
+    ],
+    "id": "R031"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      20,
+      false,
+      "flat"
+    ],
+    "id": "R032"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      "30",
+      30,
+      "profit"
+    ],
+    "id": "R033"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      31,
+      null,
+      null
+    ],
+    "id": "R034"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      20,
+      0,
+      "profit"
+    ],
+    "id": "R035"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      20,
+      -1,
+      "flat"
+    ],
+    "id": "R036"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      1,
+      -1,
+      "loss"
+    ],
+    "id": "R037"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      0,
+      -1,
+      "flat"
+    ],
+    "id": "R038"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      20,
+      0,
+      "flat"
+    ],
+    "id": "R039"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      30,
+      -10,
+      "loss"
+    ],
+    "id": "R040"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      false,
+      -1,
+      "loss"
+    ],
+    "id": "R041"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      10,
+      null,
+      "win"
+    ],
+    "id": "R042"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      20,
+      -2,
+      "loss"
+    ],
+    "id": "R043"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      30,
+      null,
+      "win"
+    ],
+    "id": "R044"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      0,
+      false,
+      "flat"
+    ],
+    "id": "R045"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      10,
+      null,
+      "profit"
+    ],
+    "id": "R046"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      true,
+      30,
+      "profit"
+    ],
+    "id": "R047"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      10,
+      1,
+      "win"
+    ],
+    "id": "R048"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -90,
+      null,
+      "profit"
+    ],
+    "id": "R049"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      30,
+      30,
+      "loss"
+    ],
+    "id": "R050"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      30,
+      null,
+      "profit"
+    ],
+    "id": "R051"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      30,
+      30,
+      "win"
+    ],
+    "id": "R052"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      "-90",
+      null,
+      null
+    ],
+    "id": "R053"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      true,
+      null,
+      null
+    ],
+    "id": "R054"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      0,
+      null,
+      "win"
+    ],
+    "id": "R055"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      10,
+      true,
+      "profit"
+    ],
+    "id": "R056"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      30,
+      -10,
+      "profit"
+    ],
+    "id": "R057"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      30,
+      null,
+      null
+    ],
+    "id": "R058"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      10,
+      false,
+      null
+    ],
+    "id": "R059"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      30,
+      true,
+      "profit"
+    ],
+    "id": "R060"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      "0",
+      0,
+      "flat"
+    ],
+    "id": "R061"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      true,
+      1,
+      "profit"
+    ],
+    "id": "R062"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      0,
+      null,
+      "profit"
+    ],
+    "id": "R063"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -20,
+      -25,
+      "profit"
+    ],
+    "id": "R064"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      true,
+      null,
+      null
+    ],
+    "id": "R065"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      false,
+      null,
+      null
+    ],
+    "id": "R066"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      0,
+      0,
+      "flat"
+    ],
+    "id": "R067"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      true,
+      -25,
+      "loss"
+    ],
+    "id": "R068"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -90,
+      false,
+      null
+    ],
+    "id": "R069"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      31,
+      -10,
+      "loss"
+    ],
+    "id": "R070"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      1,
+      0,
+      "flat"
+    ],
+    "id": "R071"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      20,
+      -1,
+      "win"
+    ],
+    "id": "R072"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      20,
+      true,
+      "loss"
+    ],
+    "id": "R073"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      31,
+      30,
+      "profit"
+    ],
+    "id": "R074"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      0,
+      true,
+      "loss"
+    ],
+    "id": "R075"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -20,
+      -26,
+      "loss"
+    ],
+    "id": "R076"
+  },
+  {
+    "buy": 70,
+    "sell": 71,
+    "fee": null,
+    "answer": [
+      10,
+      10,
+      null
+    ],
+    "id": "R077"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -89,
+      null,
+      null
+    ],
+    "id": "R078"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      "20",
+      -1,
+      "loss"
+    ],
+    "id": "R079"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": 0,
+    "answer": [
+      0,
+      0,
+      "profit"
+    ],
+    "id": "R080"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      10,
+      1,
+      "profit"
+    ],
+    "id": "R081"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      30,
+      29,
+      "profit"
+    ],
+    "id": "R082"
+  },
+  {
+    "buy": 80,
+    "sell": 82,
+    "fee": 20,
+    "answer": [
+      true,
+      0,
+      "flat"
+    ],
+    "id": "R083"
+  },
+  {
+    "buy": 100,
+    "sell": 101,
+    "fee": 9,
+    "answer": [
+      10,
+      0,
+      "profit"
+    ],
+    "id": "R084"
+  },
+  {
+    "buy": 100,
+    "sell": 100,
+    "fee": null,
+    "answer": [
+      0,
+      null,
+      null
+    ],
+    "id": "R085"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -20,
+      -25,
+      "loss"
+    ],
+    "id": "R086"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 0,
+    "answer": [
+      30,
+      30,
+      "profit"
+    ],
+    "id": "R087"
+  },
+  {
+    "buy": 90,
+    "sell": 92,
+    "fee": 21,
+    "answer": [
+      21,
+      -1,
+      "loss"
+    ],
+    "id": "R088"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      -19,
+      -25,
+      "loss"
+    ],
+    "id": "R089"
+  },
+  {
+    "buy": 99,
+    "sell": 90,
+    "fee": null,
+    "answer": [
+      -90,
+      null,
+      "win"
+    ],
+    "id": "R090"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      true,
+      -10,
+      "loss"
+    ],
+    "id": "R091"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": 40,
+    "answer": [
+      30,
+      -10,
+      "win"
+    ],
+    "id": "R092"
+  },
+  {
+    "buy": 100,
+    "sell": 103,
+    "fee": null,
+    "answer": [
+      30,
+      30,
+      null
+    ],
+    "id": "R093"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      0,
+      -1,
+      "loss"
+    ],
+    "id": "R094"
+  },
+  {
+    "buy": 100,
+    "sell": 98,
+    "fee": 5,
+    "answer": [
+      "-20",
+      -25,
+      "loss"
+    ],
+    "id": "R095"
+  },
+  {
+    "buy": 32,
+    "sell": 32,
+    "fee": 1,
+    "answer": [
+      0,
+      -1,
+      "profit"
+    ],
+    "id": "R096"
+  }
+]
